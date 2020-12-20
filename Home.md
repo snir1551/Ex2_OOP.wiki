@@ -1,17 +1,17 @@
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/4ayytyftkjlo.jpg" border="0" alt="pokemon-pikachu-go" /></a>
 
+# This projects has two parts:
 
-This projects has two parts:
 
-PART ONE
-This part is an illustration of an directed weighted graph.
+#PART ONE
+This part is represent an directed weighted graph.
 
 The graph is implemented by 5 main sections:
 
-The vertex section which signifies a single node. The section also has an inner class of an geographic location.
-The edge section which signifies a single edge between two nodes.
-The graph section which implements and shows the graph Data structure which all nodes are based in.
-The graph Algorithms section in which the graph uses to perform the various tasks.
+The vertex that represents a node in a graph. Each node has its own weight, id and location in a 2 dimensional space.
+The edge represents edge in a graph. Each EdgeData object has a source and destination node and weight.
+The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges objects
+The graph Algorithms represent  futnction and algorithms on the graph which in the graph uses to perform the various tasks.
 Juint tests.
 
 
@@ -20,21 +20,20 @@ Juint tests.
 
 
 
-PART TWO
-This part is an implementaion of the Pokemon Game.
+#PART TWO
+This part represent an implementaion of the Pokemon Game.
 
-Game related classes:
 The arena class that is communicating with the server.
 The agent class.
 The pokemon class.
-The container class- a class that conatins a comination of an agent, a pokemon and the distance between them.
 The Ex2 class that manages the game.
-Design related classes:
-The section of the popUp Screen.
-The section of the game frame.
-The section of the game panel.
-The section of the score frame.
-Located in the gameClient folder.
+The Client class.
+The MyGameFrame class.
+The MyGamePanel class.
+The WelcomeGUI class.
+The Server class.
+The ServerManagement class.
+The NodeLocation class.
 
 
 
@@ -42,10 +41,10 @@ Located in the gameClient folder.
 
 
 Util related classes:
-The point3D class responsible for creating a point in 3 dimensions.
-The Range class responsible for setting minimun and maximum values of the frame in one dimension.
-The Range2D class responsible for setting minimun and maximum values of the frame in two dimensions.
-The Range2Range class responsible for setting the point in the frame's range.
+point3D class responsible for creating a point in 3 dimensions.
+Range class responsible for setting minimun and maximum values of the frame in one dimension.
+Range2D class responsible for setting minimun and maximum values of the frame in two dimensions.
+Range2Range class responsible for setting the point in the frame's range.
 
 
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/yxdu1nzongcj.png" border="0" alt="diagram2" /></a>
