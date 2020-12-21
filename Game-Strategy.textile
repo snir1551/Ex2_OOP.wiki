@@ -8,4 +8,4 @@ All agents that need to be updated in terms of the following target, the algorit
 The algorithm selects the minimum sleep from among all the agents, and according to this we make a sleep mode.
 If the minimum sleep is less than 200, then it takes 200 for sleep.
 
-the idea was to calculate distance between sorce node to dest node , distance between sorce node to pokemon and distance between pokemon to dest node.
+the idea was to calculate distance between src node to dest node , distance between src node to pokemon and distance between pokemon to dest node.
