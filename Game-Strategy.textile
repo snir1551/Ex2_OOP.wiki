@@ -1,5 +1,6 @@
 Before we start the game, sort the Pokemon by value and put them in the array,
-We then place the agents next to the highest value Pokemon, (where each agent takes from the array a different Pokemon in a gradual index ie for example Agent # 0 chooses Pokemon # 0, Agent # 1 chooses Pokemon # 1, etc.
+We then place the agents next to the highest value Pokemon, 
+(where each agent takes from the array a different Pokemon in a gradual index ie for example Agent # 0 chooses Pokemon # 0, Agent # 1 chooses Pokemon # 1, etc.
 
 Then, the agents start moving towards the nearest Pokemon by the shortestPath algorithm which is calculating the shortest route to the next Pokemon.
 
